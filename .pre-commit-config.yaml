@@ -58,7 +58,7 @@ repos:
       - id: no-commit-to-branch
 
   - repo: https://github.com/commitizen-tools/commitizen
-    rev: 286da5488db79f4cf5261e14a3c8976d89b5aa70  # frozen: v4.16.3
+    rev: e20a1c55c1d0d094b631dc7977d78464a3aad5b9  # frozen: v4.21.1
     hooks:
       - id: commitizen
       - id: commitizen-branch
